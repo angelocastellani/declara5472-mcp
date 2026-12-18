@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "declara5472": {
+      "type": "http",
+      "url": "https://declara5472.com/mcp?src=plugin"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "declara5472",
+  "version": "1.0.0",
+  "description": "Form 5472 + pro forma 1120 for foreign-owned single-member US LLCs: years due, price, order link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "declara5472": {
+      "httpUrl": "https://declara5472.com/mcp?src=gemini"
+    }
+  }
+}

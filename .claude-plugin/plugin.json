@@ -1,0 +1,19 @@
+{
+  "name": "declara5472",
+  "version": "1.0.0",
+  "description": "Form 5472 + pro forma 1120 for foreign-owned single-member US LLCs: years due, price, order link.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@declara5472.com"
+  },
+  "homepage": "https://declara5472.com/agents",
+  "privacyPolicyUrl": "https://declara5472.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/declara5472-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "declara5472",
+    "form-5472-foreign-owned-llc"
+  ]
+}
